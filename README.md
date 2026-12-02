@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="https://portfolio.yogeshb.workers.dev/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-EDE9FE?style=flat-square&labelColor=EDE9FE&color=6D28D9" alt="Full Stack Development" />
-  <img src="https://img.shields.io/badge/AI_ENGINEERING-F3E8FF?style=flat-square&labelColor=F3E8FF&color=7E22CE" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/PYTHON-DBEAFE?style=flat-square&labelColor=DBEAFE&color=2563EB" alt="Python" />
+  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-1F2937?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_ENGINEERING-4C1D95?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-1F2937?style=flat-square&logo=python&logoColor=FFD43B" />
 </p>
 
 ---
@@ -39,69 +39,87 @@ Software Developer with 3+ years of experience building web applications, backen
 ## 🛠️ Technical Expertise
 
 <p align="center">
-  <i>My development stack, frameworks and engineering tools</i>
+  <i>Technologies and tools I use to build modern software products</i>
 </p>
 
 <table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>💻 Programming Languages</h3>
-      <img src="https://img.shields.io/badge/Python-374151?style=flat-square&logo=python&logoColor=FFD43B" />
-      <img src="https://img.shields.io/badge/JavaScript-374151?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-      <img src="https://img.shields.io/badge/TypeScript-374151?style=flat-square&logo=typescript&logoColor=3178C6" />
-      <img src="https://img.shields.io/badge/PHP-374151?style=flat-square&logo=php&logoColor=777BB4" />
-      <img src="https://img.shields.io/badge/SQL-374151?style=flat-square&logo=postgresql&logoColor=4169E1" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>🎨 Frontend Development</h3>
-      <img src="https://img.shields.io/badge/React-374151?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Next.js-374151?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Redux-374151?style=flat-square&logo=redux&logoColor=764ABC" />
-      <img src="https://img.shields.io/badge/Tailwind-374151?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
-      <img src="https://img.shields.io/badge/Bootstrap-374151?style=flat-square&logo=bootstrap&logoColor=7952B3" />
-      <img src="https://img.shields.io/badge/jQuery-374151?style=flat-square&logo=jquery&logoColor=0769AD" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>⚙️ Backend Development</h3>
-      <img src="https://img.shields.io/badge/Node.js-374151?style=flat-square&logo=nodedotjs&logoColor=68A063" />
-      <img src="https://img.shields.io/badge/Express-374151?style=flat-square&logo=express&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/FastAPI-374151?style=flat-square&logo=fastapi&logoColor=009688" />
-      <img src="https://img.shields.io/badge/Flask-374151?style=flat-square&logo=flask&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Laravel-374151?style=flat-square&logo=laravel&logoColor=FF2D20" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>🗄️ Databases</h3>
-      <img src="https://img.shields.io/badge/PostgreSQL-374151?style=flat-square&logo=postgresql&logoColor=4169E1" />
-      <img src="https://img.shields.io/badge/MySQL-374151?style=flat-square&logo=mysql&logoColor=4479A1" />
-      <img src="https://img.shields.io/badge/MongoDB-374151?style=flat-square&logo=mongodb&logoColor=47A248" />
-      <img src="https://img.shields.io/badge/Redis-374151?style=flat-square&logo=redis&logoColor=DC382D" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🤖 AI & LLM Engineering</h3>
-      <img src="https://img.shields.io/badge/LLM_APIs-4C1D95?style=flat-square&logo=openai&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/RAG-4C1D95?style=flat-square&logo=googlescholar&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/LangChain-4C1D95?style=flat-square&logo=chainlink&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Embeddings-4C1D95?style=flat-square" />
-      <img src="https://img.shields.io/badge/Semantic_Search-4C1D95?style=flat-square" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>☁️ Tools & Cloud</h3>
-      <img src="https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=F05032" />
-      <img src="https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=FFFFFF" />
-      <img src="https://img.shields.io/badge/Docker-374151?style=flat-square&logo=docker&logoColor=2496ED" />
-      <img src="https://img.shields.io/badge/AWS-374151?style=flat-square&logo=amazonaws&logoColor=FF9900" />
-      <img src="https://img.shields.io/badge/Postman-374151?style=flat-square&logo=postman&logoColor=FF6C37" />
-      <img src="https://img.shields.io/badge/Linux-374151?style=flat-square&logo=linux&logoColor=FCC624" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 💻 Programming Languages
+
+<img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=FFD43B" />
+<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🎨 Frontend Development
+
+<img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Redux-111827?style=for-the-badge&logo=redux&logoColor=764ABC" />
+<img src="https://img.shields.io/badge/Tailwind-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+<img src="https://img.shields.io/badge/Bootstrap-111827?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+### ⚙️ Backend Development
+
+<img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=68A063" />
+<img src="https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🗄️ Databases
+
+<img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+<img src="https://img.shields.io/badge/Redis-111827?style=for-the-badge&logo=redis&logoColor=DC382D" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🤖 AI & LLM Engineering
+
+<img src="https://img.shields.io/badge/LLM_APIs-2E1065?style=for-the-badge&logo=openai&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/RAG-2E1065?style=for-the-badge&logo=googlescholar&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/LangChain-2E1065?style=for-the-badge&logo=chainlink&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Embeddings-2E1065?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Semantic_Search-2E1065?style=for-the-badge" />
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### ☁️ Tools & Cloud
+
+<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED" />
+<img src="https://img.shields.io/badge/AWS-111827?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+<img src="https://img.shields.io/badge/Postman-111827?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+<img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624" />
+
+</td>
+</tr>
 </table>
 
 <p align="center">
-  <b>✦ Engineering with modern technologies and continuous improvement ✦</b>
+  <b>✦ THINK • BUILD • LEARN • INNOVATE ✦</b>
 </p>
 
 ---
@@ -109,58 +127,78 @@ Software Developer with 3+ years of experience building web applications, backen
 ## 🚀 Featured Projects
 
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01. MediCore AI</h3>
-      <b>Healthcare & Financial Management</b>
-      <p>AI-powered platform for healthcare workflows and financial management.</p>
-      <ul>
-        <li>Patient and appointment management</li>
-        <li>Billing and document management</li>
-        <li>LLM integrations and RAG</li>
-      </ul>
-      <b>Stack</b><br/>
-      <sub>React · TypeScript · Python · FastAPI · PostgreSQL · Redis</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02. ShopSphere AI</h3>
-      <b>AI-Powered E-Commerce</b>
-      <p>E-commerce platform incorporating intelligent product discovery.</p>
-      <ul>
-        <li>Intelligent product search</li>
-        <li>Semantic search capabilities</li>
-        <li>AI-powered shopping functionality</li>
-      </ul>
-      <b>Stack</b><br/>
-      <sub>React · Next.js · TypeScript · Python · FastAPI · PostgreSQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03. CRM Automation</h3>
-      <b>CRM, Domain & Service Management</b>
-      <p>Business application for CRM workflows and service automation.</p>
-      <ul>
-        <li>CRM order processing</li>
-        <li>Third-party API integrations</li>
-        <li>Domain and service management</li>
-      </ul>
-      <b>Stack</b><br/>
-      <sub>PHP · Doctrine ORM · JavaScript · MongoDB · MySQL · GoDaddy APIs</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04. Reporting & Invoicing</h3>
-      <b>Business Reporting Systems</b>
-      <p>Reporting and invoice management functionality for business operations.</p>
-      <ul>
-        <li>Dynamic reporting dashboards</li>
-        <li>Invoice generation and management</li>
-        <li>Database-driven reporting</li>
-      </ul>
-      <b>Stack</b><br/>
-      <sub>PHP · Laravel · MySQL · React · jQuery · REST APIs</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 01. MediCore AI
+
+**Healthcare & Financial Management**
+
+AI-powered platform for healthcare workflows and financial management.
+
+- Patient and appointment management
+- Billing and document management
+- LLM integrations and RAG
+
+**Stack**
+
+`React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### 02. ShopSphere AI
+
+**AI-Powered E-Commerce**
+
+E-commerce platform incorporating intelligent product discovery.
+
+- Intelligent product search
+- Semantic search capabilities
+- AI-powered shopping functionality
+
+**Stack**
+
+`React` `Next.js` `TypeScript` `Python` `FastAPI` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. CRM Automation
+
+**CRM, Domain & Service Management**
+
+Business application for CRM workflows and service automation.
+
+- CRM order processing
+- Third-party API integrations
+- Domain and service management
+
+**Stack**
+
+`PHP` `Doctrine ORM` `JavaScript` `MongoDB` `MySQL` `GoDaddy APIs`
+
+</td>
+<td width="50%" valign="top">
+
+### 04. Reporting & Invoicing
+
+**Business Reporting Systems**
+
+Reporting and invoice management functionality for business operations.
+
+- Dynamic reporting dashboards
+- Invoice generation and management
+- Database-driven reporting
+
+**Stack**
+
+`PHP` `Laravel` `MySQL` `React` `jQuery` `REST APIs`
+
+</td>
+</tr>
 </table>
 
 ---
@@ -168,12 +206,12 @@ Software Developer with 3+ years of experience building web applications, backen
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yogeshmdu&show_icons=true&hide_border=true&bg_color=1F2937&title_color=A78BFA&text_color=CBD5E1&icon_color=D4AF37&ring_color=D4AF37" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshmdu&layout=compact&hide_border=true&bg_color=1F2937&title_color=A78BFA&text_color=CBD5E1" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yogeshmdu&show_icons=true&hide_border=true&theme=github_dark&title_color=A78BFA&icon_color=D4AF37&text_color=CBD5E1&bg_color=111827" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshmdu&layout=compact&hide_border=true&theme=github_dark&title_color=A78BFA&text_color=CBD5E1&bg_color=111827" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="85%" src="https://streak-stats.demolab.com?user=yogeshmdu&theme=github-dark-blue&hide_border=true&ring=A78BFA&fire=D4AF37&currStreakLabel=A78BFA" alt="GitHub Contribution Streak" />
+  <img width="85%" src="https://streak-stats.demolab.com?user=yogeshmdu&theme=github-dark-blue&hide_border=true&background=111827&ring=A78BFA&fire=D4AF37&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
 </p>
 
 ---
@@ -181,36 +219,54 @@ Software Developer with 3+ years of experience building web applications, backen
 ## 🎯 Currently Exploring
 
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <b>🤖 AI Engineering</b><br/>
-      <sub>LLM applications and AI product architecture</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>🔎 RAG Architecture</b><br/>
-      <sub>Retrieval pipelines and knowledge-based applications</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🧠 Vector Databases</b><br/>
-      <sub>Embeddings and semantic search</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>⚡ Agentic AI</b><br/>
-      <sub>Intelligent agents and workflow automation</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>⚙️ Backend Engineering</b><br/>
-      <sub>FastAPI, API performance and scalability</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>🏗️ System Design</b><br/>
-      <sub>Distributed systems and software architecture</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 AI Engineering**
+
+<sub>LLM applications and AI product architecture</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🔎 RAG Architecture**
+
+<sub>Retrieval pipelines and knowledge-based applications</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Vector Databases**
+
+<sub>Embeddings and semantic search</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**⚡ Agentic AI**
+
+<sub>Intelligent agents and workflow automation</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**⚙️ Backend Engineering**
+
+<sub>FastAPI, API performance and scalability</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🏗️ System Design**
+
+<sub>Distributed systems and software architecture</sub>
+
+</td>
+</tr>
 </table>
 
 ---
@@ -218,10 +274,10 @@ Software Developer with 3+ years of experience building web applications, backen
 ## 💡 Development Philosophy
 
 <p align="center">
-  <img src="https://img.shields.io/badge/THINK-374151?style=for-the-badge&labelColor=374151" />
-  <img src="https://img.shields.io/badge/BUILD-6D28D9?style=for-the-badge&labelColor=6D28D9" />
-  <img src="https://img.shields.io/badge/LEARN-7C3AED?style=for-the-badge&labelColor=7C3AED" />
-  <img src="https://img.shields.io/badge/IMPROVE-B68B35?style=for-the-badge&labelColor=B68B35" />
+  <img src="https://img.shields.io/badge/THINK-374151?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILD-6D28D9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LEARN-4C1D95?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IMPROVE-B68B35?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -235,7 +291,7 @@ Software Developer with 3+ years of experience building web applications, backen
 
 <p align="center">
   <a href="https://portfolio.yogeshb.workers.dev/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
@@ -244,5 +300,5 @@ Software Developer with 3+ years of experience building web applications, backen
 </p>
 
 <p align="center">
-  Thanks for visiting my profile. Let's build something meaningful! ✨
+  <sub>Thanks for visiting my profile. Let's build something meaningful! ✨</sub>
 </p>
