@@ -36,102 +36,97 @@ Software Developer with 3+ years of experience building web applications, backen
 
 ---
 
-## Technical Expertise
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php" />
+<h2 align="center">🛠️ Technical Expertise</h2>
+<p align="center">
+  Technologies and tools I use to build modern software products.
 </p>
 
-### Frontend Development
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,jquery" />
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=javascript" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=typescript" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=php" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`Python` `JavaScript` `TypeScript` `PHP`
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=nextjs" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=redux" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=tailwind" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=bootstrap" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`React` `Next.js` `Redux` `Tailwind` `Bootstrap`
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=express" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=fastapi" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=flask" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=laravel" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`Node.js` `Express` `FastAPI` `Flask` `Laravel`
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=mysql" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=mongodb" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=redis" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`PostgreSQL` `MySQL` `MongoDB` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🤖 AI & LLM Engineering
+
+<img src="https://skillicons.dev/icons?i=python" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=fastapi" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`LLM APIs` `RAG` `LangChain` `Embeddings` `Semantic Search`
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### ☁️ Tools & Cloud
+
+<img src="https://skillicons.dev/icons?i=git" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=github" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=docker" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=aws" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+<img src="https://skillicons.dev/icons?i=postman" width="55" style="border-radius:50%;padding:8px;background:#F3F0F8;" />
+
+`Git` `GitHub` `Docker` `AWS` `Postman`
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>✦ Continuously learning and building with modern technologies ✦</b>
 </p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,laravel" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
-</p>
-
-### AI & LLM Engineering
-
-<p>
-  <img src="https://img.shields.io/badge/LLM_Integration-EDE9FE?style=flat-square&logo=openai&logoColor=6D28D9" />
-  <img src="https://img.shields.io/badge/RAG_Applications-EDE9FE?style=flat-square&logo=googlescholar&logoColor=6D28D9" />
-  <img src="https://img.shields.io/badge/LangChain-EDE9FE?style=flat-square&logo=chainlink&logoColor=6D28D9" />
-  <img src="https://img.shields.io/badge/Embeddings-EDE9FE?style=flat-square&logoColor=6D28D9" />
-  <img src="https://img.shields.io/badge/Semantic_Search-EDE9FE?style=flat-square&logoColor=6D28D9" />
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,linux" />
-</p>
-
----
-
-## Featured Projects
-
-### 01 | MediCore AI
-**AI-Powered Healthcare & Financial Management**
-
-A platform focused on healthcare workflows and financial management with AI-powered functionality.
-
-- Patient and appointment management.
-- Billing and document management.
-- LLM integrations.
-- Retrieval-augmented information retrieval.
-
-**Stack:** React, TypeScript, Python, FastAPI, PostgreSQL, Redis, LLM APIs.
-
-### 02 | ShopSphere AI
-**AI-Powered E-Commerce Platform**
-
-An e-commerce application incorporating intelligent product discovery and semantic search.
-
-- Product discovery and search.
-- Semantic search capabilities.
-- AI-powered shopping functionality.
-- Backend API development.
-
-**Stack:** React, Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis.
-
-### 03 | CRM Order Handling & Automation
-**CRM, Domain & Service Automation**
-
-Business application focused on CRM workflows and domain/service management.
-
-- CRM order processing workflows.
-- Third-party API integrations.
-- Domain and service management.
-- Dashboard and business process automation.
-
-**Stack:** PHP, Doctrine ORM, JavaScript, MongoDB, MySQL, GoDaddy APIs.
-
-### 04 | Reporting & Invoice Management
-**Business Reporting & Dashboard Systems**
-
-Business reporting application with invoice management and database-driven workflows.
-
-- Dynamic reporting dashboards.
-- Invoice generation and management.
-- Business data processing.
-- Database-driven reporting functionality.
-
-**Stack:** PHP, Laravel, MySQL, React, jQuery, REST APIs.
-
----
-
 ## GitHub Analytics
 
 <p align="center">
